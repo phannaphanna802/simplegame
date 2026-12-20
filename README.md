@@ -1,2 +1,3 @@
 # simplegame
 hi
+auga
